@@ -11,6 +11,16 @@ See also:
 
 ## Info of original DirectX SDK releases:
 ```
+DirectX SDK (April 2006)
+http://www.microsoft.com/en-us/download/details.aspx?id=24982 (removed from Microsoft Download Center)
+
+File : dxsdk_apr2006.exe
+CRC32: C02A2D01
+MD5  : 375F6B26608985842BE364D2E8996954
+SHA-1: 67B6A521AD5F4AC1A96A406243C67F877F337BF8
+```
+
+```
 DirectX SDK (August 2007)
 http://www.microsoft.com/en-us/download/details.aspx?id=13287 (removed from Microsoft Download Center)
 
